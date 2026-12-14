@@ -4,4 +4,3 @@
         self.nom = nom
         self.email = email
         self.article_achete = None
-# erreur de test
